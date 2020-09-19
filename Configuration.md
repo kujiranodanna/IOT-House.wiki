@@ -11,3 +11,5 @@
 - Email settings(if needs gmail)
 <img width="656" alt="shot2020-09-19 13 09 20" src="https://user-images.githubusercontent.com/70492305/93658848-42afe800-fa7a-11ea-88b3-cf31e9ae2f9f.png">
 
+- Save configuration settings
+<img width="548" alt="shot2020-09-19 13 34 09" src="https://user-images.githubusercontent.com/70492305/93659124-fb772680-fa7c-11ea-9a26-1bb664bf597e.png">
