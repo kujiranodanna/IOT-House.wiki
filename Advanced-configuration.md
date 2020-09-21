@@ -1,4 +1,4 @@
-Applied configuration
+Advanced configuration
 1. The DIO Control tab
 * sets the operation to start when the input terminal changes from high to low or low to high.
 
