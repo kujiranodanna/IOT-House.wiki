@@ -1,3 +1,5 @@
+* 20201008 [IOT-House_zero_w_0.14 we were released.](https://osdn.net/projects/pepolinux/releases/73770)
+
 * 20200920 [IOT-House_zero_w_0.13 we were released.](https://osdn.net/projects/pepolinux/releases/73599)
 
 * 20200822 [IOT-House_zero_w_0.12 we were released.](https://osdn.net/projects/pepolinux/releases/73493)
