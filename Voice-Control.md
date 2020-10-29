@@ -5,3 +5,4 @@ After touching the voice button, if you say "Turn on the ceiling light", you wil
 If the "GPIO Temperature" value is 25.5, touch the voice button and then say "Tell me the room temperature" and you will answer "The room temperature is 25.5 ° C".<br>
 3. If the wording you spoke to does not match the registered wording, <br>
 for example, if you say "Tell me the weather" after touching the voice button, you will answer "I did a google search because I can't understand the weather telling" and google searched page. It is displayed.
+![voice_control_pi](https://user-images.githubusercontent.com/70492305/97631221-f93cba80-1a73-11eb-84a5-3e63e1b9955d.jpg)
